@@ -1,0 +1,37 @@
+* { box-sizing: border-box; }
+body { 
+    margin: 0; padding: 24px; font-family: Arial, Helvetica, sans-serif; color: #171717; background: #fff;
+ }
+.container { 
+    max-width: 1100px; margin: 0 auto;
+ }
+h1 {
+     font-size: 30px; line-height: 1.25; margin: 12px 0 24px;
+     }
+.apps {
+     width: 100%; border-collapse: collapse; table-layout: fixed; 
+    }
+.apps td { 
+    border: 2px solid #222; text-align: center; vertical-align: middle; padding: 14px 8px; overflow-wrap: anywhere; 
+}
+.apps .app-name { 
+    font-size: 14px; min-height: 42px; 
+}
+.apps img { 
+    display: block; width: 105px; height: 105px; object-fit: contain; margin: 8px auto 0; 
+}
+.note { 
+    margin-top: 14px; font-size: 13px;
+ }
+.app-page { border: 1px solid #222; padding: 18px; min-height: 260px; }
+.app-page h1 { text-align: center; margin: 0 0 24px; }
+.app-page p { font-size: 16px; line-height: 1.6; }
+.back { display: inline-block; margin-top: 24px; }
+.back img { width: 32px; height: 32px; }
+@media (max-width: 760px) {
+ body { padding: 12px; }
+ h1 { font-size: 23px; }
+ .apps td { padding: 8px 3px; }
+ .apps .app-name { font-size: 11px; }
+ .apps img { width: 58px; height: 58px; }
+}
